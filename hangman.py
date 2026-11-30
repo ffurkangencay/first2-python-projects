@@ -3,7 +3,7 @@
 import os
 os.system("color 0B")
 os.system("cls")
-bosluk = "\t\t"  # Tam ekran için 5 veya 6 tane \t idealdir
+bosluk = "\t\t"  
 
 word_list = [ "tilki", "flamingo", "penguen" , "kertenkele", "istiridye" ]
 
@@ -78,18 +78,6 @@ stages = [r'''
 from os import write
 import random
 chosen_word = random.choice(word_list)
-
-#print(chosen_word)
-
-
-
-
-# for letter in chosen_word:
-#     if letter == guess:
-#         print("right")
-#     else:
-#         print("wrong")
-
 
 
 placeholder = ""
